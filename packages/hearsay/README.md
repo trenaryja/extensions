@@ -7,6 +7,24 @@ key, and no network once the model is on disk.
 Hearsay exists for the machines where [Superwhisper](https://superwhisper.com) can't be installed but a
 VS Code extension can. Where Superwhisper is installable, use it instead.
 
+## Install
+
+```sh
+brew install bun rust cmake
+```
+
+On Windows or Linux, install the same three tools your usual way.
+
+```sh
+git clone https://github.com/trenaryja/extensions.git
+cd extensions
+bun install
+bunx turbo run build --filter=hearsay
+cd packages/hearsay
+bun run vsce:package
+code --install-extension hearsay-0.0.0.vsix
+```
+
 ## Using it
 
 |                                     |                                                                         |
