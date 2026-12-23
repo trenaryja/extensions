@@ -5,7 +5,7 @@
 1.  Start the extension in watch mode:
 
     ```bash
-    pnpm dev
+    bun run dev
     ```
 
 2.  Launch the extension in debug mode: In VS Code, press `F5` to start debugging the extension (This launches an Extension Development Host window).
