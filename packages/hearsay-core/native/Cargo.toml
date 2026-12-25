@@ -6,7 +6,7 @@ publish = false
 
 [dependencies]
 anyhow = "1.0.95"
-cpal = "0.16.0"
+cpal = "0.18.0"
 earshot = "1.2.2"
 hound = "3.5.1"
 log = "0.4.25"

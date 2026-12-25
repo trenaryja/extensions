@@ -20,7 +20,7 @@
 	},
 	"devDependencies": {
 		"@inquirer/prompts": "^8.7.5",
-		"@trenaryja/config": "^0.3.0",
+		"@trenaryja/config": "^0.5.0",
 		"@types/node": "^26.6.6",
 		"remeda": "^2.57.0",
 		"turbo": "^2.11.10",
